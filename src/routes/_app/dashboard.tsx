@@ -6,7 +6,7 @@ export const Route = createFileRoute("/_app/dashboard")({
     const router = useRouter();
     return (
       <div className="p-6">
-        <p className="text-destructive">{error.message}</p>
+        <p className="text-destructive">{error instanceof Error ? error.message : "An unexpected error occurred."}</p>
         <button onClick={() => { router.invalidate(); reset(); }} className="mt-2 text-sm underline">Retry</button>
       </div>
     );

@@ -9,59 +9,48 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as RewardsRouteImport } from './routes/rewards'
-import { Route as ResetPasswordRouteImport } from './routes/reset-password'
-import { Route as PortalRouteImport } from './routes/portal'
-import { Route as HotspotRouteImport } from './routes/hotspot'
-import { Route as AuthRouteImport } from './routes/auth'
-import { Route as AppRouteImport } from './routes/_app'
 import { Route as IndexRouteImport } from './routes/index'
-import { Route as AppWelcomeRouteImport } from './routes/_app/welcome'
-import { Route as AppSettingsRouteImport } from './routes/_app/settings'
-import { Route as AppRoutersRouteImport } from './routes/_app/routers'
-import { Route as AppRouterDashboardRouteImport } from './routes/_app/router-dashboard'
-import { Route as AppPlansRouteImport } from './routes/_app/plans'
-import { Route as AppLoyaltyRouteImport } from './routes/_app/loyalty'
-import { Route as AppDashboardRouteImport } from './routes/_app/dashboard'
-import { Route as AppBillingRouteImport } from './routes/_app/billing'
-import { Route as AppApprovalsRouteImport } from './routes/_app/approvals'
+import { Route as AppRouteImport } from './routes/_app'
+import { Route as AuthRouteImport } from './routes/auth'
+import { Route as HotspotRouteImport } from './routes/hotspot'
+import { Route as PortalRouteImport } from './routes/portal'
+import { Route as ResetPasswordRouteImport } from './routes/reset-password'
+import { Route as RewardsRouteImport } from './routes/rewards'
 import { Route as AppSplatRouteImport } from './routes/_app/$'
-import { Route as AppSettingsIndexRouteImport } from './routes/_app/settings.index'
-import { Route as AppSettingsWhatsappRouteImport } from './routes/_app/settings.whatsapp'
-import { Route as AppSettingsPppoeRouteImport } from './routes/_app/settings.pppoe'
-import { Route as AppSettingsPaymentsRouteImport } from './routes/_app/settings.payments'
-import { Route as AppSettingsPagebuilderRouteImport } from './routes/_app/settings.pagebuilder'
-import { Route as AppSettingsHotspotRouteImport } from './routes/_app/settings.hotspot'
-import { Route as AppSettingsEmailRouteImport } from './routes/_app/settings.email'
-import { Route as AppSettingsDomainRouteImport } from './routes/_app/settings.domain'
-import { Route as AppSettingsCommunicationsRouteImport } from './routes/_app/settings.communications'
-import { Route as AppSettingsBrandingRouteImport } from './routes/_app/settings.branding'
-import { Route as AppClientsStaticRouteImport } from './routes/_app/clients.static'
-import { Route as AppClientsPppoeRouteImport } from './routes/_app/clients.pppoe'
+import { Route as AppApprovalsRouteImport } from './routes/_app/approvals'
+import { Route as AppBillingRouteImport } from './routes/_app/billing'
+import { Route as AppDashboardRouteImport } from './routes/_app/dashboard'
+import { Route as AppLoyaltyRouteImport } from './routes/_app/loyalty'
+import { Route as AppPlansRouteImport } from './routes/_app/plans'
+import { Route as AppRouterDashboardRouteImport } from './routes/_app/router-dashboard'
+import { Route as AppRoutersRouteImport } from './routes/_app/routers'
+import { Route as AppSettingsRouteImport } from './routes/_app/settings'
+import { Route as AppWelcomeRouteImport } from './routes/_app/welcome'
 import { Route as AppClientsHotspotRouteImport } from './routes/_app/clients.hotspot'
-import { Route as ApiPublicStripeWebhookRouteImport } from './routes/api/public/stripe.webhook'
-import { Route as ApiPublicProvisionTokenRouteImport } from './routes/api/public/provision.$token'
+import { Route as AppClientsPppoeRouteImport } from './routes/_app/clients.pppoe'
+import { Route as AppClientsStaticRouteImport } from './routes/_app/clients.static'
+import { Route as AppSettingsIndexRouteImport } from './routes/_app/settings.index'
+import { Route as AppSettingsBrandingRouteImport } from './routes/_app/settings.branding'
+import { Route as AppSettingsCommunicationsRouteImport } from './routes/_app/settings.communications'
+import { Route as AppSettingsDomainRouteImport } from './routes/_app/settings.domain'
+import { Route as AppSettingsEmailRouteImport } from './routes/_app/settings.email'
+import { Route as AppSettingsHotspotRouteImport } from './routes/_app/settings.hotspot'
+import { Route as AppSettingsPagebuilderRouteImport } from './routes/_app/settings.pagebuilder'
+import { Route as AppSettingsPaymentsRouteImport } from './routes/_app/settings.payments'
+import { Route as AppSettingsPppoeRouteImport } from './routes/_app/settings.pppoe'
+import { Route as AppSettingsWhatsappRouteImport } from './routes/_app/settings.whatsapp'
 import { Route as ApiPublicMpesaCallbackRouteImport } from './routes/api/public/mpesa.callback'
+import { Route as ApiPublicProvisionTokenRouteImport } from './routes/api/public/provision.$token'
+import { Route as ApiPublicStripeWebhookRouteImport } from './routes/api/public/stripe.webhook'
 import { Route as ApiPublicProvisionTokenCheckinRouteImport } from './routes/api/public/provision.$token.checkin'
 
-const RewardsRoute = RewardsRouteImport.update({
-  id: '/rewards',
-  path: '/rewards',
+const IndexRoute = IndexRouteImport.update({
+  id: '/',
+  path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ResetPasswordRoute = ResetPasswordRouteImport.update({
-  id: '/reset-password',
-  path: '/reset-password',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const PortalRoute = PortalRouteImport.update({
-  id: '/portal',
-  path: '/portal',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const HotspotRoute = HotspotRouteImport.update({
-  id: '/hotspot',
-  path: '/hotspot',
+const AppRoute = AppRouteImport.update({
+  id: '/_app',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthRoute = AuthRouteImport.update({
@@ -69,53 +58,29 @@ const AuthRoute = AuthRouteImport.update({
   path: '/auth',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AppRoute = AppRouteImport.update({
-  id: '/_app',
+const HotspotRoute = HotspotRouteImport.update({
+  id: '/hotspot',
+  path: '/hotspot',
   getParentRoute: () => rootRouteImport,
 } as any)
-const IndexRoute = IndexRouteImport.update({
-  id: '/',
-  path: '/',
+const PortalRoute = PortalRouteImport.update({
+  id: '/portal',
+  path: '/portal',
   getParentRoute: () => rootRouteImport,
 } as any)
-const AppWelcomeRoute = AppWelcomeRouteImport.update({
-  id: '/welcome',
-  path: '/welcome',
-  getParentRoute: () => AppRoute,
+const ResetPasswordRoute = ResetPasswordRouteImport.update({
+  id: '/reset-password',
+  path: '/reset-password',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const AppSettingsRoute = AppSettingsRouteImport.update({
-  id: '/settings',
-  path: '/settings',
-  getParentRoute: () => AppRoute,
+const RewardsRoute = RewardsRouteImport.update({
+  id: '/rewards',
+  path: '/rewards',
+  getParentRoute: () => rootRouteImport,
 } as any)
-const AppRoutersRoute = AppRoutersRouteImport.update({
-  id: '/routers',
-  path: '/routers',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppRouterDashboardRoute = AppRouterDashboardRouteImport.update({
-  id: '/router-dashboard',
-  path: '/router-dashboard',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppPlansRoute = AppPlansRouteImport.update({
-  id: '/plans',
-  path: '/plans',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppLoyaltyRoute = AppLoyaltyRouteImport.update({
-  id: '/loyalty',
-  path: '/loyalty',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppDashboardRoute = AppDashboardRouteImport.update({
-  id: '/dashboard',
-  path: '/dashboard',
-  getParentRoute: () => AppRoute,
-} as any)
-const AppBillingRoute = AppBillingRouteImport.update({
-  id: '/billing',
-  path: '/billing',
+const AppSplatRoute = AppSplatRouteImport.update({
+  id: '/$',
+  path: '/$',
   getParentRoute: () => AppRoute,
 } as any)
 const AppApprovalsRoute = AppApprovalsRouteImport.update({
@@ -123,9 +88,59 @@ const AppApprovalsRoute = AppApprovalsRouteImport.update({
   path: '/approvals',
   getParentRoute: () => AppRoute,
 } as any)
-const AppSplatRoute = AppSplatRouteImport.update({
-  id: '/$',
-  path: '/$',
+const AppBillingRoute = AppBillingRouteImport.update({
+  id: '/billing',
+  path: '/billing',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppDashboardRoute = AppDashboardRouteImport.update({
+  id: '/dashboard',
+  path: '/dashboard',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppLoyaltyRoute = AppLoyaltyRouteImport.update({
+  id: '/loyalty',
+  path: '/loyalty',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppPlansRoute = AppPlansRouteImport.update({
+  id: '/plans',
+  path: '/plans',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppRouterDashboardRoute = AppRouterDashboardRouteImport.update({
+  id: '/router-dashboard',
+  path: '/router-dashboard',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppRoutersRoute = AppRoutersRouteImport.update({
+  id: '/routers',
+  path: '/routers',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppSettingsRoute = AppSettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppWelcomeRoute = AppWelcomeRouteImport.update({
+  id: '/welcome',
+  path: '/welcome',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppClientsHotspotRoute = AppClientsHotspotRouteImport.update({
+  id: '/clients/hotspot',
+  path: '/clients/hotspot',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppClientsPppoeRoute = AppClientsPppoeRouteImport.update({
+  id: '/clients/pppoe',
+  path: '/clients/pppoe',
+  getParentRoute: () => AppRoute,
+} as any)
+const AppClientsStaticRoute = AppClientsStaticRouteImport.update({
+  id: '/clients/static',
+  path: '/clients/static',
   getParentRoute: () => AppRoute,
 } as any)
 const AppSettingsIndexRoute = AppSettingsIndexRouteImport.update({
@@ -133,39 +148,9 @@ const AppSettingsIndexRoute = AppSettingsIndexRouteImport.update({
   path: '/',
   getParentRoute: () => AppSettingsRoute,
 } as any)
-const AppSettingsWhatsappRoute = AppSettingsWhatsappRouteImport.update({
-  id: '/whatsapp',
-  path: '/whatsapp',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsPppoeRoute = AppSettingsPppoeRouteImport.update({
-  id: '/pppoe',
-  path: '/pppoe',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsPaymentsRoute = AppSettingsPaymentsRouteImport.update({
-  id: '/payments',
-  path: '/payments',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsPagebuilderRoute = AppSettingsPagebuilderRouteImport.update({
-  id: '/pagebuilder',
-  path: '/pagebuilder',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsHotspotRoute = AppSettingsHotspotRouteImport.update({
-  id: '/hotspot',
-  path: '/hotspot',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsEmailRoute = AppSettingsEmailRouteImport.update({
-  id: '/email',
-  path: '/email',
-  getParentRoute: () => AppSettingsRoute,
-} as any)
-const AppSettingsDomainRoute = AppSettingsDomainRouteImport.update({
-  id: '/domain',
-  path: '/domain',
+const AppSettingsBrandingRoute = AppSettingsBrandingRouteImport.update({
+  id: '/branding',
+  path: '/branding',
   getParentRoute: () => AppSettingsRoute,
 } as any)
 const AppSettingsCommunicationsRoute =
@@ -174,29 +159,44 @@ const AppSettingsCommunicationsRoute =
     path: '/communications',
     getParentRoute: () => AppSettingsRoute,
   } as any)
-const AppSettingsBrandingRoute = AppSettingsBrandingRouteImport.update({
-  id: '/branding',
-  path: '/branding',
+const AppSettingsDomainRoute = AppSettingsDomainRouteImport.update({
+  id: '/domain',
+  path: '/domain',
   getParentRoute: () => AppSettingsRoute,
 } as any)
-const AppClientsStaticRoute = AppClientsStaticRouteImport.update({
-  id: '/clients/static',
-  path: '/clients/static',
-  getParentRoute: () => AppRoute,
+const AppSettingsEmailRoute = AppSettingsEmailRouteImport.update({
+  id: '/email',
+  path: '/email',
+  getParentRoute: () => AppSettingsRoute,
 } as any)
-const AppClientsPppoeRoute = AppClientsPppoeRouteImport.update({
-  id: '/clients/pppoe',
-  path: '/clients/pppoe',
-  getParentRoute: () => AppRoute,
+const AppSettingsHotspotRoute = AppSettingsHotspotRouteImport.update({
+  id: '/hotspot',
+  path: '/hotspot',
+  getParentRoute: () => AppSettingsRoute,
 } as any)
-const AppClientsHotspotRoute = AppClientsHotspotRouteImport.update({
-  id: '/clients/hotspot',
-  path: '/clients/hotspot',
-  getParentRoute: () => AppRoute,
+const AppSettingsPagebuilderRoute = AppSettingsPagebuilderRouteImport.update({
+  id: '/pagebuilder',
+  path: '/pagebuilder',
+  getParentRoute: () => AppSettingsRoute,
 } as any)
-const ApiPublicStripeWebhookRoute = ApiPublicStripeWebhookRouteImport.update({
-  id: '/api/public/stripe/webhook',
-  path: '/api/public/stripe/webhook',
+const AppSettingsPaymentsRoute = AppSettingsPaymentsRouteImport.update({
+  id: '/payments',
+  path: '/payments',
+  getParentRoute: () => AppSettingsRoute,
+} as any)
+const AppSettingsPppoeRoute = AppSettingsPppoeRouteImport.update({
+  id: '/pppoe',
+  path: '/pppoe',
+  getParentRoute: () => AppSettingsRoute,
+} as any)
+const AppSettingsWhatsappRoute = AppSettingsWhatsappRouteImport.update({
+  id: '/whatsapp',
+  path: '/whatsapp',
+  getParentRoute: () => AppSettingsRoute,
+} as any)
+const ApiPublicMpesaCallbackRoute = ApiPublicMpesaCallbackRouteImport.update({
+  id: '/api/public/mpesa/callback',
+  path: '/api/public/mpesa/callback',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicProvisionTokenRoute = ApiPublicProvisionTokenRouteImport.update({
@@ -204,9 +204,9 @@ const ApiPublicProvisionTokenRoute = ApiPublicProvisionTokenRouteImport.update({
   path: '/api/public/provision/$token',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ApiPublicMpesaCallbackRoute = ApiPublicMpesaCallbackRouteImport.update({
-  id: '/api/public/mpesa/callback',
-  path: '/api/public/mpesa/callback',
+const ApiPublicStripeWebhookRoute = ApiPublicStripeWebhookRouteImport.update({
+  id: '/api/public/stripe/webhook',
+  path: '/api/public/stripe/webhook',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ApiPublicProvisionTokenCheckinRoute =
@@ -445,39 +445,11 @@ export interface RootRouteChildren {
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/rewards': {
-      id: '/rewards'
-      path: '/rewards'
-      fullPath: '/rewards'
-      preLoaderRoute: typeof RewardsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/reset-password': {
-      id: '/reset-password'
-      path: '/reset-password'
-      fullPath: '/reset-password'
-      preLoaderRoute: typeof ResetPasswordRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/portal': {
-      id: '/portal'
-      path: '/portal'
-      fullPath: '/portal'
-      preLoaderRoute: typeof PortalRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/hotspot': {
-      id: '/hotspot'
-      path: '/hotspot'
-      fullPath: '/hotspot'
-      preLoaderRoute: typeof HotspotRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/auth': {
-      id: '/auth'
-      path: '/auth'
-      fullPath: '/auth'
-      preLoaderRoute: typeof AuthRouteImport
+    '/': {
+      id: '/'
+      path: '/'
+      fullPath: '/'
+      preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/_app': {
@@ -487,67 +459,46 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/': {
-      id: '/'
-      path: '/'
-      fullPath: '/'
-      preLoaderRoute: typeof IndexRouteImport
+    '/auth': {
+      id: '/auth'
+      path: '/auth'
+      fullPath: '/auth'
+      preLoaderRoute: typeof AuthRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/_app/welcome': {
-      id: '/_app/welcome'
-      path: '/welcome'
-      fullPath: '/welcome'
-      preLoaderRoute: typeof AppWelcomeRouteImport
-      parentRoute: typeof AppRoute
+    '/hotspot': {
+      id: '/hotspot'
+      path: '/hotspot'
+      fullPath: '/hotspot'
+      preLoaderRoute: typeof HotspotRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_app/settings': {
-      id: '/_app/settings'
-      path: '/settings'
-      fullPath: '/settings'
-      preLoaderRoute: typeof AppSettingsRouteImport
-      parentRoute: typeof AppRoute
+    '/portal': {
+      id: '/portal'
+      path: '/portal'
+      fullPath: '/portal'
+      preLoaderRoute: typeof PortalRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_app/routers': {
-      id: '/_app/routers'
-      path: '/routers'
-      fullPath: '/routers'
-      preLoaderRoute: typeof AppRoutersRouteImport
-      parentRoute: typeof AppRoute
+    '/reset-password': {
+      id: '/reset-password'
+      path: '/reset-password'
+      fullPath: '/reset-password'
+      preLoaderRoute: typeof ResetPasswordRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_app/router-dashboard': {
-      id: '/_app/router-dashboard'
-      path: '/router-dashboard'
-      fullPath: '/router-dashboard'
-      preLoaderRoute: typeof AppRouterDashboardRouteImport
-      parentRoute: typeof AppRoute
+    '/rewards': {
+      id: '/rewards'
+      path: '/rewards'
+      fullPath: '/rewards'
+      preLoaderRoute: typeof RewardsRouteImport
+      parentRoute: typeof rootRouteImport
     }
-    '/_app/plans': {
-      id: '/_app/plans'
-      path: '/plans'
-      fullPath: '/plans'
-      preLoaderRoute: typeof AppPlansRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/loyalty': {
-      id: '/_app/loyalty'
-      path: '/loyalty'
-      fullPath: '/loyalty'
-      preLoaderRoute: typeof AppLoyaltyRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/dashboard': {
-      id: '/_app/dashboard'
-      path: '/dashboard'
-      fullPath: '/dashboard'
-      preLoaderRoute: typeof AppDashboardRouteImport
-      parentRoute: typeof AppRoute
-    }
-    '/_app/billing': {
-      id: '/_app/billing'
-      path: '/billing'
-      fullPath: '/billing'
-      preLoaderRoute: typeof AppBillingRouteImport
+    '/_app/$': {
+      id: '/_app/$'
+      path: '/$'
+      fullPath: '/$'
+      preLoaderRoute: typeof AppSplatRouteImport
       parentRoute: typeof AppRoute
     }
     '/_app/approvals': {
@@ -557,95 +508,60 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppApprovalsRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_app/$': {
-      id: '/_app/$'
-      path: '/$'
-      fullPath: '/$'
-      preLoaderRoute: typeof AppSplatRouteImport
+    '/_app/billing': {
+      id: '/_app/billing'
+      path: '/billing'
+      fullPath: '/billing'
+      preLoaderRoute: typeof AppBillingRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_app/settings/': {
-      id: '/_app/settings/'
-      path: '/'
-      fullPath: '/settings/'
-      preLoaderRoute: typeof AppSettingsIndexRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/whatsapp': {
-      id: '/_app/settings/whatsapp'
-      path: '/whatsapp'
-      fullPath: '/settings/whatsapp'
-      preLoaderRoute: typeof AppSettingsWhatsappRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/pppoe': {
-      id: '/_app/settings/pppoe'
-      path: '/pppoe'
-      fullPath: '/settings/pppoe'
-      preLoaderRoute: typeof AppSettingsPppoeRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/payments': {
-      id: '/_app/settings/payments'
-      path: '/payments'
-      fullPath: '/settings/payments'
-      preLoaderRoute: typeof AppSettingsPaymentsRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/pagebuilder': {
-      id: '/_app/settings/pagebuilder'
-      path: '/pagebuilder'
-      fullPath: '/settings/pagebuilder'
-      preLoaderRoute: typeof AppSettingsPagebuilderRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/hotspot': {
-      id: '/_app/settings/hotspot'
-      path: '/hotspot'
-      fullPath: '/settings/hotspot'
-      preLoaderRoute: typeof AppSettingsHotspotRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/email': {
-      id: '/_app/settings/email'
-      path: '/email'
-      fullPath: '/settings/email'
-      preLoaderRoute: typeof AppSettingsEmailRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/domain': {
-      id: '/_app/settings/domain'
-      path: '/domain'
-      fullPath: '/settings/domain'
-      preLoaderRoute: typeof AppSettingsDomainRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/communications': {
-      id: '/_app/settings/communications'
-      path: '/communications'
-      fullPath: '/settings/communications'
-      preLoaderRoute: typeof AppSettingsCommunicationsRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/settings/branding': {
-      id: '/_app/settings/branding'
-      path: '/branding'
-      fullPath: '/settings/branding'
-      preLoaderRoute: typeof AppSettingsBrandingRouteImport
-      parentRoute: typeof AppSettingsRoute
-    }
-    '/_app/clients/static': {
-      id: '/_app/clients/static'
-      path: '/clients/static'
-      fullPath: '/clients/static'
-      preLoaderRoute: typeof AppClientsStaticRouteImport
+    '/_app/dashboard': {
+      id: '/_app/dashboard'
+      path: '/dashboard'
+      fullPath: '/dashboard'
+      preLoaderRoute: typeof AppDashboardRouteImport
       parentRoute: typeof AppRoute
     }
-    '/_app/clients/pppoe': {
-      id: '/_app/clients/pppoe'
-      path: '/clients/pppoe'
-      fullPath: '/clients/pppoe'
-      preLoaderRoute: typeof AppClientsPppoeRouteImport
+    '/_app/loyalty': {
+      id: '/_app/loyalty'
+      path: '/loyalty'
+      fullPath: '/loyalty'
+      preLoaderRoute: typeof AppLoyaltyRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/plans': {
+      id: '/_app/plans'
+      path: '/plans'
+      fullPath: '/plans'
+      preLoaderRoute: typeof AppPlansRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/router-dashboard': {
+      id: '/_app/router-dashboard'
+      path: '/router-dashboard'
+      fullPath: '/router-dashboard'
+      preLoaderRoute: typeof AppRouterDashboardRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/routers': {
+      id: '/_app/routers'
+      path: '/routers'
+      fullPath: '/routers'
+      preLoaderRoute: typeof AppRoutersRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/settings': {
+      id: '/_app/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof AppSettingsRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/welcome': {
+      id: '/_app/welcome'
+      path: '/welcome'
+      fullPath: '/welcome'
+      preLoaderRoute: typeof AppWelcomeRouteImport
       parentRoute: typeof AppRoute
     }
     '/_app/clients/hotspot': {
@@ -655,11 +571,95 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AppClientsHotspotRouteImport
       parentRoute: typeof AppRoute
     }
-    '/api/public/stripe/webhook': {
-      id: '/api/public/stripe/webhook'
-      path: '/api/public/stripe/webhook'
-      fullPath: '/api/public/stripe/webhook'
-      preLoaderRoute: typeof ApiPublicStripeWebhookRouteImport
+    '/_app/clients/pppoe': {
+      id: '/_app/clients/pppoe'
+      path: '/clients/pppoe'
+      fullPath: '/clients/pppoe'
+      preLoaderRoute: typeof AppClientsPppoeRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/clients/static': {
+      id: '/_app/clients/static'
+      path: '/clients/static'
+      fullPath: '/clients/static'
+      preLoaderRoute: typeof AppClientsStaticRouteImport
+      parentRoute: typeof AppRoute
+    }
+    '/_app/settings/': {
+      id: '/_app/settings/'
+      path: '/'
+      fullPath: '/settings/'
+      preLoaderRoute: typeof AppSettingsIndexRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/branding': {
+      id: '/_app/settings/branding'
+      path: '/branding'
+      fullPath: '/settings/branding'
+      preLoaderRoute: typeof AppSettingsBrandingRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/communications': {
+      id: '/_app/settings/communications'
+      path: '/communications'
+      fullPath: '/settings/communications'
+      preLoaderRoute: typeof AppSettingsCommunicationsRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/domain': {
+      id: '/_app/settings/domain'
+      path: '/domain'
+      fullPath: '/settings/domain'
+      preLoaderRoute: typeof AppSettingsDomainRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/email': {
+      id: '/_app/settings/email'
+      path: '/email'
+      fullPath: '/settings/email'
+      preLoaderRoute: typeof AppSettingsEmailRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/hotspot': {
+      id: '/_app/settings/hotspot'
+      path: '/hotspot'
+      fullPath: '/settings/hotspot'
+      preLoaderRoute: typeof AppSettingsHotspotRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/pagebuilder': {
+      id: '/_app/settings/pagebuilder'
+      path: '/pagebuilder'
+      fullPath: '/settings/pagebuilder'
+      preLoaderRoute: typeof AppSettingsPagebuilderRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/payments': {
+      id: '/_app/settings/payments'
+      path: '/payments'
+      fullPath: '/settings/payments'
+      preLoaderRoute: typeof AppSettingsPaymentsRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/pppoe': {
+      id: '/_app/settings/pppoe'
+      path: '/pppoe'
+      fullPath: '/settings/pppoe'
+      preLoaderRoute: typeof AppSettingsPppoeRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/_app/settings/whatsapp': {
+      id: '/_app/settings/whatsapp'
+      path: '/whatsapp'
+      fullPath: '/settings/whatsapp'
+      preLoaderRoute: typeof AppSettingsWhatsappRouteImport
+      parentRoute: typeof AppSettingsRoute
+    }
+    '/api/public/mpesa/callback': {
+      id: '/api/public/mpesa/callback'
+      path: '/api/public/mpesa/callback'
+      fullPath: '/api/public/mpesa/callback'
+      preLoaderRoute: typeof ApiPublicMpesaCallbackRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/provision/$token': {
@@ -669,11 +669,11 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiPublicProvisionTokenRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/api/public/mpesa/callback': {
-      id: '/api/public/mpesa/callback'
-      path: '/api/public/mpesa/callback'
-      fullPath: '/api/public/mpesa/callback'
-      preLoaderRoute: typeof ApiPublicMpesaCallbackRouteImport
+    '/api/public/stripe/webhook': {
+      id: '/api/public/stripe/webhook'
+      path: '/api/public/stripe/webhook'
+      fullPath: '/api/public/stripe/webhook'
+      preLoaderRoute: typeof ApiPublicStripeWebhookRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/api/public/provision/$token/checkin': {

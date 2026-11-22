@@ -8,4 +8,5 @@
 - [x] Router dashboard: active customers, packages, payment confirmed time
 - [ ] Daraja keys in Settings → Payments — waiting on user to enter them
 - [ ] Sign-up alert emails — waiting on user to connect a domain
-- [ ] Phone-on-Wi-Fi test of buy page — needs user's physical router
+- [ ] Run MikroTik setup command and upload login.html — requires access to the user's physical router
+- [ ] Verify phone reaches buy page and connects after payment — requires user's router, phone, and active payment credentials
