@@ -16,17 +16,18 @@ export type Database = {
     Tables: {
       app_settings: {
         Row: {
-          data: Json
+          data: NonNullable<Json>
           section: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
-          data?: Json
+          data?: NonNullable<Json>
           section: string
           updated_at?: string
         }
         Update: {
-          data?: Json
+          data?: NonNullable<Json>
           section?: string
           updated_at?: string
         }
@@ -52,6 +53,7 @@ export type Database = {
           updated_at: string
           username: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -123,6 +125,7 @@ export type Database = {
           points: number
           reason: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id: string
           created_at?: string
@@ -164,6 +167,7 @@ export type Database = {
           upload_kbps: number
           validity_days: number
         }
+        ComputedFields: never
         Insert: {
           active?: boolean
           created_at?: string
@@ -203,6 +207,7 @@ export type Database = {
           id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           avatar_url?: string | null
           created_at?: string
@@ -246,6 +251,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount?: number
           checkout_id?: string | null
@@ -320,6 +326,7 @@ export type Database = {
           router_id: string
           stage: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -374,6 +381,7 @@ export type Database = {
           use_https: boolean
           username: string
         }
+        ComputedFields: never
         Insert: {
           auto_bridge?: boolean
           auto_configured?: boolean
@@ -438,6 +446,7 @@ export type Database = {
           name: string
           status: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -460,6 +469,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           id?: string
           role: Database["public"]["Enums"]["app_role"]
