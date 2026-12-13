@@ -10,3 +10,5 @@
 - [ ] Sign-up alert emails — waiting on user to connect a domain
 - [ ] Run MikroTik setup command and upload login.html — requires access to the user's physical router
 - [ ] Verify phone reaches buy page and connects after payment — requires user's router, phone, and active payment credentials
+- [ ] Production-readiness audit and release — verify critical app flows, address release blockers, and publish only after safe configuration checks
+- [ ] Secure Daraja production credentials — replace credentials shared in chat, collect them securely, and keep Live disabled until the production passkey is supplied and verified
